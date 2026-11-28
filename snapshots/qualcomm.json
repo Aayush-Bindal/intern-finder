@@ -1,12 +1,16 @@
 {
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/search?location=India",
-  "last_checked": "2026-11-28T15:09:26Z",
-  "text_length": 10272,
-  "text_sha1": "993dc6be199501ec97a28653e5d134d7544e012f",
+  "last_checked": "2026-11-28T23:26:43Z",
+  "text_length": 7784,
+  "text_sha1": "99198e0e97268f47c8294136650f2b741fc1775a",
   "matches": {
+    "Engineering Intern": {
+      "snippet": "…eer Linux IOT Projects Hyderabad, Telangāna, India Software Engineering Posted 3 months ago Interim Engineering Intern_2027_HW Bangalore, India + 1 more Interim Engineering Intern - HW Posted 3 months ago Lead Data Sci…",
+      "first_seen": "2026-11-28T23:26:42Z"
+    },
     "Engineer": {
-      "snippet": "…Sort: Distance Show map Turn on job alerts for this search Manage AI and DSP Applications Software Engineer Hyderabad, Telangāna, India Systems Engineering Posted 10 months ago engineer staff Hyderabad, Tela…",
+      "snippet": "…ad your resume 554 jobs Sort: Distance Show map Turn on job alerts for this search Manage Synthesis Engineer, Sr Lead Hyderabad, Telangāna, India + 1 more Hardware Engineering Posted 2 months ago Staff CPU Po…",
       "first_seen": "2026-11-27T01:33:22Z"
     }
   }
