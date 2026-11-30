@@ -1,12 +1,12 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-11-29T23:55:11Z",
-  "text_length": 6092,
-  "text_sha1": "8e8874f6555e4982f329074b8a914dce68f64892",
+  "last_checked": "2026-11-30T06:41:12Z",
+  "text_length": 6129,
+  "text_sha1": "a9e36b974e3e39d9c3adfd202b53e547dfcf524b",
   "matches": {
     "Intern": {
-      "snippet": "…ducts and Solutions to lead the execution of digital payment product strategies, collaborating with internal teams to enhance Mastercard cardholder payment experiences. The role requires strong analytical s…",
+      "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
     }
   }
