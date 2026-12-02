@@ -1,13 +1,8 @@
 {
   "company": "Wells Fargo",
   "url": "https://www.wellsfargojobs.com/",
-  "last_checked": "2026-12-01T01:23:44Z",
-  "text_length": 3626,
-  "text_sha1": "b39fdb524daedd3ff4aa6688410ee43002188d30",
-  "matches": {
-    "Summer": {
-      "snippet": "…obs Here is just a selection of our latest job opportunities: View all jobs 2028 Investment Banking Summer Internship – Early Careers Save NEW YORK, New York / CHARLOTTE, North Carolina Administrative & Cor…",
-      "first_seen": "2026-12-01T01:23:43Z"
-    }
-  }
+  "last_checked": "2026-12-02T01:34:07Z",
+  "text_length": 3272,
+  "text_sha1": "6a7d0e314c85b5897fc257f5f1900f36d8f7c17d",
+  "matches": {}
 }

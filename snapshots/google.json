@@ -1,12 +1,12 @@
 {
   "company": "Google",
   "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India",
-  "last_checked": "2026-12-01T01:14:09Z",
-  "text_length": 13919,
-  "text_sha1": "df0868b0027b565172d84231d63302bcaaa2919d",
+  "last_checked": "2026-12-02T01:23:50Z",
+  "text_length": 14441,
+  "text_sha1": "ba6e734e3360c0cf9596b762e0835d2e2cdb45ad",
   "matches": {
     "Bengaluru": {
-      "snippet": "…Jobs search results Silicon AI/ML lead Hardware Architect, Google Cloud corporate_fare Google place Bengaluru, Karnataka, India bar_chart Advanced Minimum qualifications Bachelor's degree in Electrical Enginee…",
+      "snippet": "…oyee Relations Partner (Fixed-Term Contract) corporate_fare Google place Gurugram, Haryana, India ; Bengaluru, Karnataka, India ; +1 more bar_chart Mid Minimum qualifications Bachelor's degree or equivalent pr…",
       "first_seen": "2026-09-28T15:14:08Z"
     }
   }

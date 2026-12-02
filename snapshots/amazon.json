@@ -1,12 +1,16 @@
 {
   "company": "Amazon",
   "url": "https://www.amazon.jobs/en/search?loc_query=India",
-  "last_checked": "2026-12-01T01:12:51Z",
-  "text_length": 45011,
-  "text_sha1": "ca2a3ab8511369a593878ae678b104690355deae",
+  "last_checked": "2026-12-02T01:22:35Z",
+  "text_length": 44029,
+  "text_sha1": "39759783d74481a5823b03ec426a622f4072d107",
   "matches": {
+    "Summer 2027": {
+      "snippet": "…sourcing new business experience ...Read more Startup Project Manager (Execution) Intern Spring and Summer 2027 (CA, CT, FL,TX) Cleburne, TX, USA +4 other locations | Job ID: 10534584 Posted September 9, 2026 (U…",
+      "first_seen": "2026-12-02T01:22:34Z"
+    },
     "Summer": {
-      "snippet": "…9 jobs Reno(9) 9 jobs Rheinberg(9) 9 jobs Ruskin(9) 9 jobs San Marcos(9) 9 jobs St Thomas(9) 9 jobs Summerville(9) 9 jobs Tilbury(9) 9 jobs Torrazza Piemonte(9) 9 jobs Ulm(9) 9 jobs Vercelli(9) 9 jobs Akron…",
+      "snippet": "…) 9 jobs Reno(9) 9 jobs Rheinberg(9) 9 jobs Ruskin(9) 9 jobs Spanaway(9) 9 jobs St Thomas(9) 9 jobs Summerville(9) 9 jobs Thornton(9) 9 jobs Tilbury(9) 9 jobs Vercelli(9) 9 jobs Adelaide(8) 8 jobs Akron(8)…",
       "first_seen": "2026-09-28T15:12:58Z"
     }
   }
