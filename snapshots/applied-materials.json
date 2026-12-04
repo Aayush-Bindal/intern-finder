@@ -1,12 +1,16 @@
 {
   "company": "Applied Materials",
   "url": "https://careers.appliedmaterials.com/",
-  "last_checked": "2026-12-03T06:33:08Z",
-  "text_length": 9417,
-  "text_sha1": "9ad0e8c6100f61ba886d7913a213495bab408412",
+  "last_checked": "2026-12-04T07:43:45Z",
+  "text_length": 11691,
+  "text_sha1": "0ef83c33d8c3016044382f048d24e72085f4a492",
   "matches": {
+    "Summer 2027": {
+      "snippet": "…osted 3 months ago Sr. Data Scientist Austin,TX Marketing & Business Development Posted 21 days ago Summer 2027 Data Scientist Intern -Bachelor's (Austin, TX) Austin,TX Interns Posted a month ago Sr Data Scienti…",
+      "first_seen": "2026-12-04T07:43:44Z"
+    },
     "Intern": {
-      "snippet": "…and handling sensitive situations. Collaborates effectively with customers, vendors, suppliers, and internal stakeholders. Minimum Qualifications Completion of Associate's Degree Preferred Qualifications Ba…",
+      "snippet": "…ncluding location, hire grade, job-related knowledge, skills, experience, and with consideration of internal equity of our current team members. In addition to a comprehensive benefits package, candidates m…",
       "first_seen": "2026-09-28T15:23:34Z"
     }
   }
