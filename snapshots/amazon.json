@@ -1,12 +1,12 @@
 {
   "company": "Amazon",
   "url": "https://www.amazon.jobs/en/search?loc_query=India",
-  "last_checked": "2026-12-04T07:34:23Z",
-  "text_length": 42862,
-  "text_sha1": "5257e8f49993543aec8fda86dd653f0131d8d181",
+  "last_checked": "2026-12-04T20:23:18Z",
+  "text_length": 45824,
+  "text_sha1": "11ba3fc906354878994c66bb97ee5a331eb856d5",
   "matches": {
     "Summer": {
-      "snippet": "…ialto(9) 9 jobs San Marcos(9) 9 jobs Sayama-shi(9) 9 jobs Spartanburg(9) 9 jobs St Thomas(9) 9 jobs Summerville(9) 9 jobs Thornton(9) 9 jobs Adelaide(8) 8 jobs Akron(8) 8 jobs Alcalá de Henares(8) 8 jobs Al…",
+      "snippet": "…Rheinberg(9) 9 jobs Saran(9) 9 jobs Sayama-shi(9) 9 jobs Spartanburg(9) 9 jobs St Thomas(9) 9 jobs Summerville(9) 9 jobs Thornton(9) 9 jobs Adelaide(8) 8 jobs Akron(8) 8 jobs Alcalá de Henares(8) 8 jobs Al…",
       "first_seen": "2026-09-28T15:12:58Z"
     }
   }
