@@ -1,12 +1,16 @@
 {
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/search?location=India",
-  "last_checked": "2026-12-05T06:19:36Z",
-  "text_length": 9054,
-  "text_sha1": "885adf29118461a0590d9598d89c77a5f3ddb136",
+  "last_checked": "2026-12-05T19:57:39Z",
+  "text_length": 11452,
+  "text_sha1": "d064e353667c732bdd5c47abc8ca9277aabd73f3",
   "matches": {
+    "Engineering Intern": {
+      "snippet": "…m/GNSS Systems Engineer Hyderabad, Telangāna, India Systems Engineering Posted 3 months ago Interim Engineering Intern_2027_HW Bangalore, India + 1 more Interim Engineering Intern - HW Posted 3 months ago Lead Data Sci…",
+      "first_seen": "2026-12-05T19:57:38Z"
+    },
     "Engineer": {
-      "snippet": "…your resume 509 jobs Sort: Distance Show map Turn on job alerts for this search Manage Senior Lead Engineer - Linux Kernel Development Hyderabad, Telangāna, India Software Engineering Posted 4 months ago DFT…",
+      "snippet": "…for this search Manage \"Java Backend\" and \"Cloud Platform\" Lead Bangalore, India + 1 more Software Engineering Posted 3 months ago NPU AI/Processor Synthesis Engineer- Sr Staff Bangalore, India + 1 more ASIC…",
       "first_seen": "2026-11-27T01:33:22Z"
     }
   }
