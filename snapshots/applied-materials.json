@@ -1,12 +1,16 @@
 {
   "company": "Applied Materials",
   "url": "https://careers.appliedmaterials.com/",
-  "last_checked": "2026-12-05T20:06:00Z",
-  "text_length": 9556,
-  "text_sha1": "68552900e7b436cdfbb45b9f96090eb7023e8f4f",
+  "last_checked": "2026-12-06T06:11:14Z",
+  "text_length": 11691,
+  "text_sha1": "10306dccd636b1a73c78684fa46d1f72dfdcd212",
   "matches": {
+    "Summer 2027": {
+      "snippet": "…usiness Development Posted a month ago AI/ML Engineer Santa Clara,CA Engineering Posted a month ago Summer 2027 Data Scientist Intern - Master's (Santa Clara, CA) Santa Clara,CA Interns Posted a month ago Senior…",
+      "first_seen": "2026-12-06T06:11:13Z"
+    },
     "Intern": {
-      "snippet": "…and handling sensitive situations. Collaborates effectively with customers, vendors, suppliers, and internal stakeholders. Minimum Qualifications Completion of Associate's Degree Preferred Qualifications Ba…",
+      "snippet": "…ncluding location, hire grade, job-related knowledge, skills, experience, and with consideration of internal equity of our current team members. In addition to a comprehensive benefits package, candidates m…",
       "first_seen": "2026-09-28T15:23:34Z"
     }
   }
