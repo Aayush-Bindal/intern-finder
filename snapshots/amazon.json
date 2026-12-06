@@ -1,12 +1,12 @@
 {
   "company": "Amazon",
   "url": "https://www.amazon.jobs/en/search?loc_query=India",
-  "last_checked": "2026-12-06T06:01:39Z",
-  "text_length": 45264,
-  "text_sha1": "a67d39f9acf0f249002d8cd163e132cbdd05d3f4",
+  "last_checked": "2026-12-06T19:55:29Z",
+  "text_length": 43512,
+  "text_sha1": "35c5be69ab9b2c917489b1cc358c4b5ad24ecfb3",
   "matches": {
     "Summer": {
-      "snippet": "…jobs Obetz(9) 9 jobs Rheinberg(9) 9 jobs Saran(9) 9 jobs Sayama-shi(9) 9 jobs Spartanburg(9) 9 jobs Summerville(9) 9 jobs Thornton(9) 9 jobs Adelaide(8) 8 jobs Akron(8) 8 jobs Alcalá de Henares(8) 8 jobs Al…",
+      "snippet": "…orthampton(9) 9 jobs Rheinberg(9) 9 jobs Saran(9) 9 jobs Sayama-shi(9) 9 jobs Spartanburg(9) 9 jobs Summerville(9) 9 jobs Thornton(9) 9 jobs Adelaide(8) 8 jobs Akron(8) 8 jobs Alcalá de Henares(8) 8 jobs Al…",
       "first_seen": "2026-09-28T15:12:58Z"
     }
   }
