@@ -1,17 +1,13 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-12-08T17:55:01Z",
-  "text_length": 6134,
-  "text_sha1": "4a83c7a132de6ea6af65400158faa9e9d833c51e",
+  "last_checked": "2026-12-09T03:28:52Z",
+  "text_length": 6131,
+  "text_sha1": "201b2a914e298708bb6a64453b60c38641d77132",
   "matches": {
     "Intern": {
       "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
-    },
-    "Software Engineer": {
-      "snippet": "…for experienced technical product managers with expertise in large-scale, distributed systems. Lead Software Engineer Location: O Fallon, United States of America, 63368-7263 Category : Engineering Job ID: R-291490 We…",
-      "first_seen": "2026-12-07T06:41:32Z"
     }
   }
 }

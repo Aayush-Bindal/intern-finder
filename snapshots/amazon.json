@@ -1,13 +1,8 @@
 {
   "company": "Amazon",
   "url": "https://www.amazon.jobs/en/search?loc_query=India",
-  "last_checked": "2026-12-08T17:44:28Z",
-  "text_length": 46943,
-  "text_sha1": "9a568b6f9cd059f80a97a8d0ea717055622bdc66",
-  "matches": {
-    "Summer": {
-      "snippet": "…8) 8 jobs Ruskin(8) 8 jobs Sakai-shi(8) 8 jobs Saran(8) 8 jobs Sauget(8) 8 jobs St Thomas(8) 8 jobs Summerville(8) 8 jobs Ulm(8) 8 jobs Vercelli(8) 8 jobs Aberdeen(7) 7 jobs Alexandria(7) 7 jobs Amarillo(7)…",
-      "first_seen": "2026-09-28T15:12:58Z"
-    }
-  }
+  "last_checked": "2026-12-09T03:18:29Z",
+  "text_length": 5933,
+  "text_sha1": "c911668730085fdaeec9127a6139dc467e441fdb",
+  "matches": {}
 }
