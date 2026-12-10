@@ -1,13 +1,17 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-12-09T20:13:54Z",
-  "text_length": 6131,
-  "text_sha1": "0a65449db548861787521edd657be77f05949fc2",
+  "last_checked": "2026-12-10T13:26:02Z",
+  "text_length": 5972,
+  "text_sha1": "52454a5c940f6813f2154f562effe2fc33557e97",
   "matches": {
     "Intern": {
       "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
+    },
+    "Software Engineer": {
+      "snippet": "…l. View the government form and more information about this requirement. Be the First to Apply Lead Software Engineer Location: Pune, India, 411006 Category : Engineering Job ID: R-289580 Become part of our team as a…",
+      "first_seen": "2026-12-10T13:26:01Z"
     }
   }
 }
