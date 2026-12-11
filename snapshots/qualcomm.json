@@ -1,12 +1,16 @@
 {
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/search?location=India",
-  "last_checked": "2026-12-10T13:16:31Z",
-  "text_length": 8434,
-  "text_sha1": "c26b5720bc21a010b45b3aad63275d9b13b598b3",
+  "last_checked": "2026-12-11T08:57:33Z",
+  "text_length": 8834,
+  "text_sha1": "5dc57b1506ae44e12fcb6ae91a909e8cf5f6e6be",
   "matches": {
+    "Engineering Intern": {
+      "snippet": "…GAOC Accountant Hyderabad, Telangāna, India Global Accounting Ops Center Posted 17 days ago Interim Engineering Intern_2027_SW Hyderabad, Telangāna, India Interim Engineering Intern - SW Posted a day ago Staff Engineer…",
+      "first_seen": "2026-12-11T08:57:32Z"
+    },
     "Engineer": {
-      "snippet": "…ff CPU Power Management Firmware Developer - Limits Management Hyderabad, Telangāna, India Software Engineering Posted a year ago NPU Design implementation (Synthesis) Principal/Manager Bangalore, India + 1 m…",
+      "snippet": "…jobs Sort: Distance Show map Turn on job alerts for this search Manage Chipset Power Systems -Staff Engineer Hyderabad, Telangāna, India Systems Engineering Posted 23 days ago GAOC Accountant Hyderabad, Telan…",
       "first_seen": "2026-11-27T01:33:22Z"
     }
   }
