@@ -1,17 +1,20 @@
 {
-  "last_run": "2026-12-14T03:35:21Z",
+  "last_run": "2026-12-15T00:57:12Z",
   "companies_checked": 95,
   "failures": [
+    "Meesho",
+    "Zepto",
     "Krutrim",
     "Myntra",
-    "Zomato",
     "PayU",
     "Policybazaar",
     "MakeMyTrip",
     "Udaan",
     "OfBusiness",
     "Honeywell",
-    "Morgan Stanley"
+    "Morgan Stanley",
+    "Soaiverse",
+    "AvInyaSQ"
   ],
-  "emails_sent": 1
+  "emails_sent": 0
 }

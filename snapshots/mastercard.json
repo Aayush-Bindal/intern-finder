@@ -1,17 +1,13 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-12-14T03:32:46Z",
-  "text_length": 6075,
-  "text_sha1": "56650bb9465741de758f42abb4e04c8b8d44765e",
+  "last_checked": "2026-12-15T00:53:22Z",
+  "text_length": 5360,
+  "text_sha1": "9a747ceaf1aa903f8248207df2c5d7eb541f5ab2",
   "matches": {
     "Intern": {
       "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
-    },
-    "Software Engineer": {
-      "snippet": "…View the government form and more information about this requirement. Be the First to Apply Senior Software Engineer Location: O Fallon, United States of America, 63368-7263 Category : Engineering Job ID: R-287313 Be…",
-      "first_seen": "2026-12-14T03:32:45Z"
     }
   }
 }
