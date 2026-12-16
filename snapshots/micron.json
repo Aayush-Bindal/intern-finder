@@ -1,8 +1,21 @@
 {
   "company": "Micron",
   "url": "https://in.micron.com/about/careers/university-recruiting",
-  "last_checked": "2026-12-15T00:51:53Z",
-  "text_length": 298,
-  "text_sha1": "19b990a6dae8e5bf29ebc289961059ea60955e8c",
-  "matches": {}
+  "last_checked": "2026-12-16T02:06:48Z",
+  "text_length": 6438,
+  "text_sha1": "0c8efa587eb57d8ed398a914f3c18f751bc4ee3a",
+  "matches": {
+    "New Graduate": {
+      "snippet": "…hnology search Home About Careers University recruiting ABOUT University recruiting Micron welcomes new graduates to one of the fastest ramps in Indian semiconductor history! We are ramping up our presence in Ind…",
+      "first_seen": "2026-12-16T02:06:46Z"
+    },
+    "Intern": {
+      "snippet": "…ith a culture built on innovation, impact and growth​ Discover why we are ranked one of the top 100 internship programs in the U.S.​ Learn more Discover your internship opportunity Whether you're refining y…",
+      "first_seen": "2026-12-16T02:06:46Z"
+    },
+    "Internship": {
+      "snippet": "…ith a culture built on innovation, impact and growth​ Discover why we are ranked one of the top 100 internship programs in the U.S.​ Learn more Discover your internship opportunity Whether you're refining your…",
+      "first_seen": "2026-12-16T02:06:46Z"
+    }
+  }
 }
