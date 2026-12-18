@@ -1,16 +1,16 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-12-17T22:01:28Z",
-  "text_length": 6087,
-  "text_sha1": "660189cfc0b36c6eeddd748e6994b3f431c4e95a",
+  "last_checked": "2026-12-18T04:19:30Z",
+  "text_length": 4989,
+  "text_sha1": "3d6c3db7c0bcfb55bd455c6a50b04dbad73f56da",
   "matches": {
     "Intern": {
       "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
     },
     "Software Engineer": {
-      "snippet": "…otocols, collaborating with senior engineers and stakeholders. Ideal candidates bring strong AI and software engineering expertise. Manager Security Evaluation Expert Location: Portugal, P-1269-046 Category : Product…",
+      "snippet": "…email. View the government form and more information about this requirement. Be the First to Apply Software Engineer II Location: Pune, India, 411006 Category : Engineering Job ID: R-208485 A talented software develo…",
       "first_seen": "2026-12-16T02:08:19Z"
     }
   }
