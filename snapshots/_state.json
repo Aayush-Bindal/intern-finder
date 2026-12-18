@@ -1,8 +1,7 @@
 {
-  "last_run": "2026-12-18T12:17:56Z",
+  "last_run": "2026-12-18T21:52:46Z",
   "companies_checked": 95,
   "failures": [
-    "NVIDIA",
     "Krutrim",
     "Myntra",
     "Zomato",
@@ -13,9 +12,7 @@
     "OfBusiness",
     "Honeywell",
     "Keysight Technologies",
-    "Morgan Stanley",
-    "Soaiverse",
-    "AvInyaSQ"
+    "Morgan Stanley"
   ],
   "emails_sent": 0
 }
