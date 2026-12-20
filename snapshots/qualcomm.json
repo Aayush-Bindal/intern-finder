@@ -1,12 +1,16 @@
 {
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/search?location=India",
-  "last_checked": "2026-12-20T11:43:38Z",
-  "text_length": 8802,
-  "text_sha1": "e61aff53dd6595691d060375b71d1c4340303851",
+  "last_checked": "2026-12-20T16:56:14Z",
+  "text_length": 8554,
+  "text_sha1": "63bac3d74000e6672176fe7ddd8343cc92335ace",
   "matches": {
+    "Engineering Intern": {
+      "snippet": "…) Senior Manager - Hyderabad Hyderabad, Telangāna, India Human Resources Posted 14 days ago Interim Engineering Intern_2027_SW Hyderabad, Telangāna, India Interim Engineering Intern - SW Posted 11 days ago Lead Data Sc…",
+      "first_seen": "2026-12-20T16:56:13Z"
+    },
     "Engineer": {
-      "snippet": "…urney Upload your resume 590 jobs Sort: Distance Show map Turn on job alerts for this search Manage Engineer, Senior -Audio DSP AI Hyderabad, Telangāna, India Systems Engineering Posted a month ago CPU STA En…",
+      "snippet": "…e 590 jobs Sort: Distance Show map Turn on job alerts for this search Manage Senior Camera Firmware Engineer Hyderabad, Telangāna, India Systems Engineering Posted 19 days ago Camera Firmware Engineer Hyderab…",
       "first_seen": "2026-11-27T01:33:22Z"
     }
   }
