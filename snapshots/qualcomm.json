@@ -1,13 +1,21 @@
 {
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/search?location=India",
-  "last_checked": "2026-12-22T13:35:25Z",
-  "text_length": 10953,
-  "text_sha1": "eff8e08d298e735ddf902862da6e17008942ad3b",
+  "last_checked": "2026-12-22T22:48:23Z",
+  "text_length": 6840,
+  "text_sha1": "d39235a0434467fc0bd96bdd8c61a8fd29be3600",
   "matches": {
+    "Engineering Intern": {
+      "snippet": "…t Counsel San Diego, California, United States of America Patent Counsel Posted a month ago Interim Engineering Intern_2027_SW Hyderabad, Telangāna, India Interim Engineering Intern - SW Posted 13 days ago Interim Engi…",
+      "first_seen": "2026-12-22T22:48:22Z"
+    },
     "Engineer": {
-      "snippet": "…age PWB Designer, Lead Hyderabad, Telangāna, India PWB Design Posted a month ago Senior Lead/Senior Engineer - Static Analysis & Agentic AI Hyderabad, Telangāna, India Security Engineering Posted a month ago…",
+      "snippet": "…arch Manage Interim Patent Intern Hyderabad, Telangāna, India Interim Intern Posted 3 months ago Sr Engineer: Embedded AI Architecture and Systems Engineer Hyderabad, Telangāna, India Systems Engineering Post…",
       "first_seen": "2026-11-27T01:33:22Z"
+    },
+    "Summer": {
+      "snippet": "…years 4 - 8 years 8+ years Top skills Criminal Law Previously worked as 1. Interim Patent Intern 2. Summer Associate 3. Intellectual Property Associate 4. Programmer Analyst 5. Legal Similar jobs Patent Cou…",
+      "first_seen": "2026-12-22T22:48:22Z"
     }
   }
 }

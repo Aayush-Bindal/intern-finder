@@ -1,16 +1,16 @@
 {
   "company": "Arm",
   "url": "https://careers.arm.com/",
-  "last_checked": "2026-12-22T13:43:19Z",
-  "text_length": 7209,
-  "text_sha1": "18f0716fa95e97d34aee4ddfecc5ffc54ec63010",
+  "last_checked": "2026-12-22T22:56:04Z",
+  "text_length": 7227,
+  "text_sha1": "99efdc3593693e2c3c51f375ec9af954a9e0d7e3",
   "matches": {
     "Intern": {
-      "snippet": "…ask that you please try again later. Skip to main content Emerging Talent PROGRAMS Apprentices (UK) Interns Graduates Explore Emerging Talent INFORMATION Get into Tech Hiring Process Parents and Teachers FA…",
+      "snippet": "…ith ‘NOTIFY ME’ in the subject line. Skip to main content Emerging Talent PROGRAMS Apprentices (UK) Interns Graduates Explore Emerging Talent INFORMATION Get into Tech Hiring Process Parents and Teachers FA…",
       "first_seen": "2026-09-28T15:22:56Z"
     },
     "Graduate": {
-      "snippet": "…you please try again later. Skip to main content Emerging Talent PROGRAMS Apprentices (UK) Interns Graduates Explore Emerging Talent INFORMATION Get into Tech Hiring Process Parents and Teachers FAQ FAQ: You…",
+      "snippet": "…IFY ME’ in the subject line. Skip to main content Emerging Talent PROGRAMS Apprentices (UK) Interns Graduates Explore Emerging Talent INFORMATION Get into Tech Hiring Process Parents and Teachers FAQ FAQ: You…",
       "first_seen": "2026-09-28T15:22:56Z"
     }
   }
