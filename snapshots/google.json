@@ -1,12 +1,12 @@
 {
   "company": "Google",
   "url": "https://www.google.com/about/careers/applications/jobs/results/?location=India",
-  "last_checked": "2026-12-23T04:58:16Z",
-  "text_length": 14667,
-  "text_sha1": "840419f999474dc62eef5fb13e633aa60784d8bb",
+  "last_checked": "2026-12-23T13:12:30Z",
+  "text_length": 14786,
+  "text_sha1": "7c2ced0107354e0eb7721eb947c1fafe3f8fc53d",
   "matches": {
     "Bengaluru": {
-      "snippet": "…e India (Fixed-Term Contract) Senior Software Engineer, Search AI Infra corporate_fare Google place Bengaluru, Karnataka, India bar_chart Mid Minimum qualifications Bachelor’s degree or equivalent practical ex…",
+      "snippet": "…sults Network Operations Engineer, Google Enterprise Network Operations corporate_fare Google place Bengaluru, Karnataka, India bar_chart Mid Minimum qualifications Bachelor's degree in Network Engineering or…",
       "first_seen": "2026-09-28T15:14:08Z"
     }
   }

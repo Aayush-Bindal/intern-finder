@@ -1,8 +1,17 @@
 {
   "company": "Amazon",
   "url": "https://www.amazon.jobs/en/search?loc_query=India",
-  "last_checked": "2026-12-23T04:57:07Z",
-  "text_length": 5729,
-  "text_sha1": "d42c60497eee2e79ccaac1f89a0c1ae6f487f01a",
-  "matches": {}
+  "last_checked": "2026-12-23T13:11:24Z",
+  "text_length": 5942,
+  "text_sha1": "d6681f78d911bdfe0e679f824a5238b2d373e0ca",
+  "matches": {
+    "2027 Internship": {
+      "snippet": "…er Bachelor's degree or equivalent in Geotechnical Engineering Data Center Engineering Operations - 2027 Internship, DCEO Save job Data Center Engineering Operations - 2027 Internship, DCEO Dubai, ARE Posted Oct 9,…",
+      "first_seen": "2026-12-23T13:11:22Z"
+    },
+    "2027 Intern": {
+      "snippet": "…er Bachelor's degree or equivalent in Geotechnical Engineering Data Center Engineering Operations - 2027 Internship, DCEO Save job Data Center Engineering Operations - 2027 Internship, DCEO Dubai, ARE Posted Oct…",
+      "first_seen": "2026-12-23T13:11:22Z"
+    }
+  }
 }
