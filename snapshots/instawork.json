@@ -1,12 +1,12 @@
 {
   "company": "Instawork",
   "url": "https://job-boards.greenhouse.io/instawork",
-  "last_checked": "2026-12-23T22:50:27Z",
-  "text_length": 3978,
-  "text_sha1": "86ddb0b97b71c579a695b6bbe9a39dae7c277188",
+  "last_checked": "2026-12-24T05:14:55Z",
+  "text_length": 3975,
+  "text_sha1": "d3086ac6a3012385bbd4d3f50344aa0f470d711f",
   "matches": {
     "Hardware Intern": {
-      "snippet": "…ru, Karnataka, India Forward Deployed Robotics EngineerNew San Francisco, California, United States Hardware Intern — Robotics & AI Bengaluru, Karnataka, India Hardware Technician Lead || Night Shift Bengaluru, Karn…",
+      "snippet": "…aluru, Karnataka, India Forward Deployed Robotics Engineer San Francisco, California, United States Hardware Intern — Robotics & AI Bengaluru, Karnataka, India Hardware Technician Lead || Night Shift Bengaluru, Karn…",
       "first_seen": "2026-09-28T15:27:06Z"
     },
     "IT Intern": {
@@ -14,7 +14,7 @@
       "first_seen": "2026-09-28T15:27:06Z"
     },
     "Intern": {
-      "snippet": "…taka, India Forward Deployed Robotics EngineerNew San Francisco, California, United States Hardware Intern — Robotics & AI Bengaluru, Karnataka, India Hardware Technician Lead || Night Shift Bengaluru, Karn…",
+      "snippet": "…rnataka, India Forward Deployed Robotics Engineer San Francisco, California, United States Hardware Intern — Robotics & AI Bengaluru, Karnataka, India Hardware Technician Lead || Night Shift Bengaluru, Karn…",
       "first_seen": "2026-09-28T15:27:06Z"
     }
   }
