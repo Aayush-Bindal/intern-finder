@@ -1,8 +1,17 @@
 {
   "company": "Amazon",
   "url": "https://www.amazon.jobs/en/search?loc_query=India",
-  "last_checked": "2026-12-24T22:31:46Z",
-  "text_length": 5880,
-  "text_sha1": "86ebb525ce44ce20c75b6882068732d502b2f1ee",
-  "matches": {}
+  "last_checked": "2026-12-25T04:50:27Z",
+  "text_length": 5407,
+  "text_sha1": "7164779759b36984fe590a8c67e8f0226d39bfed",
+  "matches": {
+    "Summer 2027": {
+      "snippet": "…s experience 4+ years of robotics work cells and control systems experience … Area Manager Intern - Summer 2027 (NY, NJ, PA, DE, MD, CT, MA, NH, RI, VT, ME) Save job Area Manager Intern - Summer 2027 (NY, NJ, PA…",
+      "first_seen": "2026-12-25T04:50:25Z"
+    },
+    "Summer": {
+      "snippet": "…s experience 4+ years of robotics work cells and control systems experience … Area Manager Intern - Summer 2027 (NY, NJ, PA, DE, MD, CT, MA, NH, RI, VT, ME) Save job Area Manager Intern - Summer 2027 (NY, N…",
+      "first_seen": "2026-12-25T04:50:25Z"
+    }
+  }
 }
