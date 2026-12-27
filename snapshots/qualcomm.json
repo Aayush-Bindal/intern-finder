@@ -1,12 +1,16 @@
 {
   "company": "Qualcomm",
   "url": "https://careers.qualcomm.com/careers/search?location=India",
-  "last_checked": "2026-12-27T12:45:41Z",
-  "text_length": 6158,
-  "text_sha1": "27d443d8911180056a4e01dc7187a73098f2946c",
+  "last_checked": "2026-12-27T22:02:25Z",
+  "text_length": 11323,
+  "text_sha1": "76d8130b766e92c9dfd56df41cadbe4b1a7c1ece",
   "matches": {
+    "Engineering Intern": {
+      "snippet": "…Test Engineering Posted 3 months ago 2026 Intern-Modem System Test Engineer Beijing, China Interim Engineering Intern - SW Posted 10 months ago Senior Test Automation Engineer (Python) - Cork, Ireland Cork, Ireland AS…",
+      "first_seen": "2026-12-27T22:02:24Z"
+    },
     "Engineer": {
-      "snippet": "…pload your resume 613 jobs Sort: Distance Show map Turn on job alerts for this search Manage CPU PD Engineer, Lead Hyderabad, Telangāna, India CPU Engineering Posted 2 months ago Graphics Compiler Test Engine…",
+      "snippet": "…load your resume 614 jobs Sort: Distance Show map Turn on job alerts for this search Manage Sr Lead Engineer- Modem Test Hyderabad, Telangāna, India Cellular System Test Engineering Posted 13 days ago Senior…",
       "first_seen": "2026-11-27T01:33:22Z"
     }
   }
