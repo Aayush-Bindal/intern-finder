@@ -1,13 +1,17 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-12-28T15:51:51Z",
-  "text_length": 6146,
-  "text_sha1": "3aa2f3e7f3d7945df92dcc2abf99d3f6a587ea80",
+  "last_checked": "2026-12-29T01:41:01Z",
+  "text_length": 6010,
+  "text_sha1": "dd46e2c18cce5a02ceaddf9dde3e72231095e69f",
   "matches": {
     "Intern": {
       "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
+    },
+    "Software Engineer": {
+      "snippet": "…candidates have strong experience in data science, pricing analytics, and advanced analytics. Lead Software Engineer (Java) Location: New York, United States of America, 10016 Category : Engineering Job ID: R-294264…",
+      "first_seen": "2026-12-29T01:41:01Z"
     }
   }
 }
