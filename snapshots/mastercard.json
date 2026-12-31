@@ -1,16 +1,12 @@
 {
   "company": "Mastercard",
   "url": "https://careers.mastercard.com/",
-  "last_checked": "2026-12-30T23:57:08Z",
-  "text_length": 6048,
-  "text_sha1": "9e3c8826d056403f2e3842d640312bdb810cd657",
+  "last_checked": "2026-12-31T05:23:06Z",
+  "text_length": 6154,
+  "text_sha1": "311d10a99b5ba312c5e4f0039c24d09423904df0",
   "matches": {
-    "Summer 2027": {
-      "snippet": "…orm and more information about this requirement. Be the First to Apply Associate Consultant Intern, Summer 2027 – Saudi Arabia Location: Saudi Arabia, Saudi Arabia, 11586 Category : Other Job ID: R-287594 We are…",
-      "first_seen": "2026-12-30T05:19:56Z"
-    },
     "Intern": {
-      "snippet": "…rnment form and more information about this requirement. Be the First to Apply Associate Consultant Intern, Summer 2027 – Saudi Arabia Location: Saudi Arabia, Saudi Arabia, 11586 Category : Other Job ID: R-…",
+      "snippet": "…atbot Sounds A quick heads up to let you know that when you use our AI-powered chat bot, Mastercard International Inc. and its affiliates and third-party suppliers process your personal information in conne…",
       "first_seen": "2026-09-28T15:24:28Z"
     }
   }
