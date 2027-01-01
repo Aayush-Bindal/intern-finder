@@ -1,8 +1,13 @@
 {
   "company": "Wells Fargo",
   "url": "https://www.wellsfargojobs.com/",
-  "last_checked": "2026-12-31T23:22:36Z",
-  "text_length": 3319,
-  "text_sha1": "309dd2d30d9caed33a96c8e461cb464f472ba6f8",
-  "matches": {}
+  "last_checked": "2027-01-01T05:47:36Z",
+  "text_length": 3869,
+  "text_sha1": "80b2f10ab19471ac04bd12dc3f069805e1daf41c",
+  "matches": {
+    "Summer": {
+      "snippet": "…is just a selection of our latest job opportunities: View all jobs 2028 CIB Chief Operating Office Summer Internship – Early Careers (Charlotte) Save CHARLOTTE, North Carolina Administrative & Corporate Se…",
+      "first_seen": "2027-01-01T05:47:35Z"
+    }
+  }
 }
